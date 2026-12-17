@@ -1,101 +1,312 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Taylor Snow - Accounting Portfolio</title>
-<!-- Bootstrap CSS -->
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet">
-<style>
-body { background-color: #f8f9fa; font-family: 'Segoe UI', Tahoma, sans-serif; }
-.hero { background: linear-gradient(135deg,#4e73df,#1cc88a); color:white; padding:60px 0; text-align:center;}
-.section-title { margin-top:40px; margin-bottom:20px; text-align:center;}
-.card-img-top { max-height:250px; object-fit:cover; }
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Taylor Snow | Résumé</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+  <style>
+    body {
+      background-color: #f5f7fa;
+      color: #243447;
+      font-family: "Segoe UI", Tahoma, sans-serif;
+      line-height: 1.7;
+    }
+
+    .hero {
+      background: #17344d;
+      color: white;
+      padding: 65px 20px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.5rem, 6vw, 4rem);
+      font-weight: 700;
+    }
+
+    .hero a {
+      color: white;
+    }
+
+    .resume {
+      max-width: 950px;
+      background: white;
+      margin: 35px auto;
+      padding: 40px;
+      border-radius: 12px;
+    }
+
+    .section-title {
+      color: #17344d;
+      font-size: 1.5rem;
+      font-weight: 700;
+      border-bottom: 2px solid #dce5ed;
+      padding-bottom: 10px;
+      margin: 35px 0 20px;
+    }
+
+    .entry {
+      margin-bottom: 26px;
+    }
+
+    .entry-heading {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 5px 20px;
+    }
+
+    .entry h3 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .date {
+      color: #526477;
+    }
+
+    .role {
+      color: #526477;
+      margin-bottom: 8px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    footer {
+      text-align: center;
+      color: #526477;
+      padding: 15px 20px 30px;
+    }
+
+    @media (max-width: 600px) {
+      .resume {
+        margin: 20px 12px;
+        padding: 24px;
+      }
+    }
+  </style>
 </head>
+
 <body>
 
-<!-- Hero -->
-<section class="hero">
-  <div class="container">
+  <header class="hero">
     <h1>Taylor Snow</h1>
-    <p>Pre-Accounting Student | Brigham Young University | GPA: 3.8</p>
-    <p>Provo, UT | 510-363-0438 | taylorsnowyost@gmail.com</p>
-  </div>
-</section>
+    <p class="fs-5">
+      BYU Pre-Business Student | Strategy, Analytics &amp; Sales
+    </p>
+    <p class="mb-0">
+      Provo, Utah |
+      <a href="mailto:tsnow07@byu.edu">tsnow07@byu.edu</a>
+    </p>
+  </header>
 
-<!-- Career Path -->
-<section class="container">
-  <h2 class="section-title">Projected Career Path</h2>
-  <p class="lead text-center">
-    My goal is to become a certified public accountant (CPA) working in corporate finance or auditing. I plan to leverage my analytical skills and accounting knowledge to provide insights that help businesses operate more efficiently and comply with financial regulations.
-  </p>
-</section>
+  <main class="resume">
 
-<!-- Work Experience -->
-<section class="container">
-  <h2 class="section-title">Experience</h2>
-  <div class="row">
-    <div class="col-md-6">
-      <div class="card mb-3">
-        <div class="card-body">
-          <h5 class="card-title">Mosida Market – Steakhouse Crew</h5>
-          <p class="card-text">Worked for 3 months, serving customers, preparing orders, and ensuring smooth daily operations.</p>
+    <section aria-labelledby="about-heading">
+      <h2 id="about-heading" class="section-title">About Me</h2>
+      <p>
+        I am a pre-business student at Brigham Young University
+        planning to apply to the Strategic Management program.
+        I enjoy solving business problems, analyzing information,
+        and working with people. Through sales, customer service,
+        and case competitions, I have developed communication,
+        teamwork, and problem-solving skills. I am interested in
+        opportunities that combine business strategy and analytics.
+      </p>
+    </section>
+
+    <section aria-labelledby="education-heading">
+      <h2 id="education-heading" class="section-title">Education</h2>
+
+      <div class="entry">
+        <div class="entry-heading">
+          <h3>Brigham Young University</h3>
+          <span class="date">Expected graduation: April 2028</span>
         </div>
+        <p class="role">Pre-Business | Provo, Utah</p>
+        <ul>
+          <li>Cumulative GPA: 3.6/4.0</li>
+          <li>Intended major: Strategic Management</li>
+          <li>
+            Coursework includes accounting, economics,
+            information systems, and business communication.
+          </li>
+        </ul>
       </div>
-    </div>
-    <div class="col-md-6">
-      <div class="card mb-3">
-        <div class="card-body">
-          <h5 class="card-title">Previous Work Experience</h5>
-          <ul>
-            <li>Chipotle – Crew Member: Served 200+ customers daily, trained new employees, developed teamwork and efficiency.</li>
-            <li>Walmart – Retail Associate: Assisted 100+ customers per shift, managed inventory, enhanced communication and teamwork skills.</li>
-            <li>Full-Time LDS Missionary: 2 years of teaching, service, leadership, mentoring, and cultural adaptation in San Antonio.</li>
-          </ul>
+    </section>
+
+    <section aria-labelledby="experience-heading">
+      <h2 id="experience-heading" class="section-title">Experience</h2>
+
+      <div class="entry">
+        <div class="entry-heading">
+          <h3>Reli Energy Solutions</h3>
+          <span class="date">June–August 2026</span>
         </div>
+        <p class="role">Door-to-Door Sales | Portland, Oregon Area</p>
+        <ul>
+          <li>
+            Communicated with homeowners about insulation services
+            and opportunities for home energy improvements.
+          </li>
+          <li>
+            Ranked as the top representative for one week,
+            generating more than $50,000 in revenue.
+          </li>
+          <li>Placed in the top 10 during two additional weeks.</li>
+        </ul>
       </div>
-    </div>
-  </div>
-</section>
 
-<!-- Contributions -->
-<section class="container">
-  <h2 class="section-title">Anticipated Contributions</h2>
-  <p class="lead text-center">
-    By combining my accounting knowledge, attention to detail, and experience working in teams, I aim to help companies streamline financial operations, increase transparency, and make informed decisions. My goal is to contribute to a more efficient and ethical business environment.
-  </p>
-</section>
-
-<!-- Academic Achievements -->
-<section class="container">
-  <h2 class="section-title">Academic Achievements & Media</h2>
-  <div class="row">
-    <div class="col-md-6 mb-3">
-      <div class="card">
-        <img src="https://via.placeholder.com/300x300.png?text=Your+Photo" class="card-img-top" alt="Taylor Snow">
-        <div class="card-body">
-          <p class="card-text text-center">This is me—highlighting my academic journey in pre-accounting.</p>
+      <div class="entry">
+        <div class="entry-heading">
+          <h3>Fox Pest Control</h3>
+          <span class="date">January–June 2026</span>
         </div>
+        <p class="role">Door-to-Door Sales Representative</p>
+        <ul>
+          <li>Sold 15 pest-control service accounts.</li>
+          <li>
+            Developed skills in explaining services,
+            responding to objections, and building customer trust.
+          </li>
+        </ul>
       </div>
-    </div>
-    <div class="col-md-6 mb-3">
-      <div class="card">
-        <img src="https://via.placeholder.com/300x200.png?text=Accounting+Class" class="card-img-top" alt="Accounting Class">
-        <div class="card-body">
-          <p class="card-text text-center">Maintaining a 3.8 GPA while completing pre-accounting coursework demonstrates strong analytical and time-management skills.</p>
+
+      <div class="entry">
+        <div class="entry-heading">
+          <h3>Mosida Market</h3>
+          <span class="date">September 2025–April 2026</span>
         </div>
+        <p class="role">Farmhouse Kitchen &amp; Sales | Provo, Utah</p>
+        <ul>
+          <li>
+            Handled approximately 100–150 customer transactions per day.
+          </li>
+          <li>
+            Prepared orders, assisted customers, and supported
+            daily kitchen and retail operations.
+          </li>
+          <li>
+            Recommended premium meat products based on customer needs.
+          </li>
+        </ul>
       </div>
-    </div>
-  </div>
-</section>
 
-<!-- Footer -->
-<footer class="text-center py-4">
-  <p>&copy; 2025 Taylor Snow</p>
-</footer>
+      <div class="entry">
+        <h3>Additional Experience</h3>
+        <ul>
+          <li>
+            <strong>Chipotle:</strong>
+            Two years of food preparation, customer service,
+            and teamwork.
+          </li>
+          <li>
+            <strong>Walmart:</strong>
+            Stocked shelves and supported inventory organization.
+          </li>
+        </ul>
+      </div>
+    </section>
 
-<!-- Bootstrap JS -->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"></script>
+    <section aria-labelledby="projects-heading">
+      <h2 id="projects-heading" class="section-title">
+        Projects &amp; Case Competitions
+      </h2>
+
+      <div class="entry">
+        <h3>Pioneer Peak Outfitters Case Competition</h3>
+        <ul>
+          <li>
+            Finalist in a team competition focused on business
+            analysis and recommendations.
+          </li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <h3>Merit Medical Case Competition</h3>
+        <ul>
+          <li>
+            Helped develop a supplier partnership proposal to improve
+            sustainability reporting and manufacturing efficiency.
+          </li>
+          <li>
+            Developed implementation timelines and a stakeholder
+            communication plan.
+          </li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <h3>Riptide Bracelets Website</h3>
+        <ul>
+          <li>
+            Created a marketing website for my brother’s
+            Etsy bracelet business.
+          </li>
+          <li>
+            Applied HTML and CSS to organize product information
+            and connect visitors with the shop.
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section aria-labelledby="service-heading">
+      <h2 id="service-heading" class="section-title">
+        Leadership &amp; Service
+      </h2>
+
+      <div class="entry">
+        <h3>Full-Time Volunteer Missionary</h3>
+        <p class="role">
+          The Church of Jesus Christ of Latter-day Saints |
+          San Antonio, Texas | Two years
+        </p>
+        <ul>
+          <li>
+            Taught individuals and families from different backgrounds
+            and participated in community service.
+          </li>
+          <li>
+            Developed communication, mentoring, planning,
+            and leadership skills.
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section aria-labelledby="skills-heading">
+      <h2 id="skills-heading" class="section-title">Skills</h2>
+      <ul>
+        <li>
+          <strong>Data &amp; Business Tools:</strong>
+          Excel, VBA, SQL, and Tableau
+        </li>
+        <li>
+          <strong>Web Development:</strong>
+          HTML and CSS
+        </li>
+        <li>
+          <strong>Business:</strong>
+          Sales, customer service, presentations,
+          teamwork, and business analysis
+        </li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Taylor Snow</p>
+  </footer>
+
 </body>
 </html>
